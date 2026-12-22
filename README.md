@@ -1,14 +1,15 @@
 # Student Management System
 
-Proyek ini adalah aplikasi sederhana berbasis Python (`aplikasi_siswa.py`) untuk mengelola data siswa.
+Aplikasi pengelolaan nilai siswa berbasis Python dan Tkinter (`aplikasi_siswa.py`).
 
 ## Fitur Utama
-* Menambahkan data siswa baru
-* Menampilkan daftar siswa
+* Menambahkan data dan nilai siswa baru
+* Menampilkan daftar siswa beserta nilainya
 * Mengelola informasi siswa secara sederhana
 
 ## Cara Menjalankan
 1. Pastikan Python sudah terinstal di perangkatmu.
 2. Unduh atau clone repositori ini.
-3. Buka terminal atau command prompt di folder proyek, lalu jalankan:
-   python aplikasi_siswa.py
+3. Buka terminal di folder proyek, lalu ketik perintah ini:
+
+    python aplikasi_siswa.py
